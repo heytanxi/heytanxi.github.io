@@ -1,7 +1,7 @@
 (() => {
   const chinese = {
-    "Tan Xi — Educator": "谭西｜教育工作者",
-    "Tan Xi": "谭西",
+    "Xi Tan — Educator": "谭西｜教育工作者",
+    "Xi Tan": "谭西",
     "Menu +": "菜单 +",
     "Main": "主导航",
     "Journey": "我的经历",
@@ -16,7 +16,7 @@
     "I believe deeply in the power of trust. When kids feel seen and trusted, they can find their spark and unlock their potential. For me, the most beautiful moment is seeing a child take ownership of their experience.": "我深信信任的力量。当孩子感到自己被看见、被信任，就有机会发现心中那份热爱，发挥自己的潜能。对我而言，最美好的时刻，是看到一个孩子开始为自己的经历做主。",
     "Every kid is unique and powerful, if we believe so.": "只要我们愿意相信，每个孩子都独一无二，也都充满力量。",
     "My Journey": "走进我的经历",
-    "Abstract ink sketch of Tan Xi speaking into a microphone and holding a presentation clicker": "谭西手持话筒和翻页笔演讲的水墨速写",
+    "Abstract ink sketch of Xi Tan speaking into a microphone and holding a presentation clicker": "谭西手持话筒和翻页笔演讲的水墨速写",
     "Education & Teaching": "教育背景与教学经历",
     "Southwest University of Science and Technology": "西南科技大学",
     "BA in Business English · Mianyang, Sichuan, China": "商务英语学士 · 四川绵阳",
@@ -392,7 +392,7 @@
     "Final work": "最终作品",
     "What makes the authentic self? The girl who painted this portrait kept thinking about how often other people judge us. Amid all those opinions, she wondered, who am I really?": "什么才是真实的自我？画这幅肖像的女孩一直在想，我们总会听到来自外界的种种评价。在这些声音里，真正的我究竟是谁？",
     "WeChat articles in Chinese ·": "微信公众号 ·",
-    "Tan Xi’s Growth Lab": "谭西的成长实验室",
+    "Xi Tan’s Growth Lab": "谭西的成长实验室",
     "Jameson said, “My project failed”": "Jameson：“我的项目失败了”",
     "Twelve-year-old Jameson wanted to tackle the smell in the school bathroom. Why did he think his project had failed?": "12 岁的 Jameson 想解决学校厕所的异味问题。他为什么觉得项目失败了？",
     "Talking about authenticity at 2050": "在 2050 大会，我分享了「本真性」",
