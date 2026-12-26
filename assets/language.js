@@ -35,7 +35,6 @@
     "Critical Thinking": "批判性思维",
     "Students debated questions from their own lives, as well as wider issues in society and technology.": "孩子们从自己的生活谈起，也围绕社会和科技议题展开辩论。",
     "Sep 2024 – Present": "2024 年 9 月至今",
-    "buildspace for kids": "buildspace for kids · 儿童项目工坊",
     "Each student starts with a curiosity or a real-world problem they want to solve and builds a project from scratch.": "每个孩子从自己的好奇心出发，或从一个想解决的现实问题入手，从零开始做一个项目。",
     "Project-Based Learning (PBL) in Practice": "项目式学习（PBL）实践",
     "I guided five individual projects through one-on-one mentoring online.": "我通过线上一对一辅导，指导了五个个人项目。",
