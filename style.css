@@ -350,6 +350,8 @@ h3 { text-wrap: balance }
 .stages li:last-child::before { background: var(--ink); color: white }
 .stages h4 { text-align: center; font-size: 1.3em }
 .stages figure { margin: 0 }
+.stage-reflections { grid-row: span 2 }
+.stage-reflections p + p { margin-top: 1em }
 .stages a { display: block; background: white; border: 1px solid #dae4de; cursor: zoom-in }
 .stages img { display: block; width: 100%; height: clamp(260px, 23vw, 390px); object-fit: contain }
 .stages li:nth-child(n+4) img { height: clamp(360px, 35vw, 540px) }
@@ -392,6 +394,14 @@ h3 { text-wrap: balance }
 .stages cite { display: block; margin-top: 1em; font: 14px/1.5 'Courier New', monospace }
 @media (min-width: 901px) {
   .six-stops li img, .six-stops li:nth-child(n+4) img { height: auto }
+}
+#dali-market-project .stages li:is(:nth-child(4), :nth-child(5)) {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+#dali-market-project .stages li:is(:nth-child(4), :nth-child(5)) h4 {
+  margin-bottom: 8px;
 }
 
 @media (min-width: 901px) {
