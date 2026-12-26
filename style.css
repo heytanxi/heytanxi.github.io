@@ -293,6 +293,8 @@ h3 { text-wrap: balance }
   font: 15px/1.4 'Courier New', monospace;
 }
 #festival-project .question { margin-top: 1.25em }
+.festival-reflection { grid-column: 1 / -1; max-width: 68ch; margin: auto; border-top: 1px solid var(--tint); padding-top: 1.5em }
+.project .festival-reflection h4 { color: var(--ink); margin-bottom: .5em }
 #festival-project figure { margin: 0 }
 #festival-project img { display: block; width: 100%; height: auto; margin-bottom: 8px }
 #festival-project figcaption a { color: inherit; text-decoration: underline }
