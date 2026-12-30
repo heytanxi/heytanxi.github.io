@@ -7,7 +7,6 @@
     "Journey": "我的经历",
     "Educational Philosophy": "教育理念",
     "Student Projects": "学生项目",
-    "Students’ Projects and Achievements": "学生项目与成果",
     "Writings": "写作",
     "Recommendations": "我的推荐",
     "Hi, I’m": "你好，我是",
